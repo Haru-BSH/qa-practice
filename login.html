@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><meta charset="UTF-8"><title>연습용 로그인</title></head>
+<body>
+  <h1>로그인</h1>
+  <label>아이디 <input id="user"></label>
+  <label>비밀번호 <input id="pw" type="password"></label>
+  <button onclick="login()">로그인</button>
+  <p id="msg"></p>
+  <script>
+    function login() {
+      const u = document.getElementById("user").value;
+      const p = document.getElementById("pw").value;
+      const msg = document.getElementById("msg");
+      if (u === "") msg.textContent = "아이디를 입력하세요.";
+      else if (u === "qa" && p === "test1234") msg.textContent = "로그인 성공";
+      else msg.textContent = "아이디 또는 비밀번호가 올바르지 않습니다.";
+    }
+  </script>
+</body>
+</html>
