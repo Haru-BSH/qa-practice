@@ -7,7 +7,7 @@ def test_page_title(login_page):
 
 def test_login_success(login_page):
     login_page.login("qa", "test1234")
-    expect(login_page.message).to_have_text("로그인 성공")
+    expect(login_page.message).to_have_text("로그인 성공!")
 
 
 def test_login_wrong_password(login_page):
